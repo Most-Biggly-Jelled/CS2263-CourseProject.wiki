@@ -1,9 +1,9 @@
-## Project Summary:
+# Project Summary:
 
-## Team Roles:
-  # Gina:
-  # Dustin:
-  # Rowan:
-  # Madison:
+# Team Roles:
+  ### Gina:
+  ### Dustin:
+  ### Rowan:
+  ### Madison:
 
-## Communications Methods:
+# Communications Methods:
