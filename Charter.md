@@ -17,4 +17,4 @@ Git, Deployment
   * Meeting attendance will be ensured by conducting a check at the start of every meeting to ensure everyone is present.
   * Project and design decisions will be decided amongst the team members via text chat in the appropriate channels on the team Discord. (i.e. UI channel, Design channel, etc.)
   * Tasks will be assigned during the project based on the roles chosen by each team member.
-  * Disputes between team members will be resolved via a meeting in the team Discord with the entire team present.
+  * Disputes between team members will be resolved via a meeting in the team Discord with the entire team present (or, if agreement is not met in the meeting, the conflict will be resolved via trial by combat between the offending members, with the winner being assumed to be correct.)
