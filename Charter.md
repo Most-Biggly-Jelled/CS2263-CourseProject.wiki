@@ -3,13 +3,18 @@ The goal of this project is to build a "ToDo List Manager" as a collaborative gr
 
 # Team Roles
   ### Gina
-Team Leader, Requirements, Build
+ * Team Leader
+ * Requirements
+ * Build
   ### Dustin
-UI, Design
+ * UI
+ * Design
   ### Rowan
-Development, Testing
+ * Development
+ * Testing
   ### Madison
-Git, Deployment
+ * Git
+ * Deployment
 
 # Communications Methods
   * Meetings will be held via the team Discord.
