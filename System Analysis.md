@@ -40,10 +40,7 @@ Creating Sub-Tasks
 | (5) Enters the name/title of the Subtask.         |                                                                                                                                                                         |
 |                                                   | (6) Prompts user for further information about the new subtask; due date, etc.                                                                                          |
 | (7) Select save when finished adding information. |                                                                                                                                                                         |
-Actor | System
-:-- | :-- 
-(1) Example | &nbsp;
-&nbsp; | (2) Response
+
 
 Deleting Tasks
 
