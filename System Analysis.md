@@ -31,7 +31,15 @@ Actor | System
 &nbsp; | (2) Response
 
 Creating Sub-Tasks
-
+| Actor                                             | System                                                                                                                                                                  |
+|---------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| (1) User selects a task from a list.              |                                                                                                                                                                         |
+|                                                   | (2) Display task details.                                                                                                                                               |
+| (3) Select 'Add Subtask'.                         |                                                                                                                                                                         |
+|                                                   | (4) Checks that selected task does not have a parent class.  If it does, system prints the appropriate message and exits.  If not, prompt user for name of new subtask. |
+| (5) Enters the name/title of the Subtask.         |                                                                                                                                                                         |
+|                                                   | (6) Prompts user for further information about the new subtask; due date, etc.                                                                                          |
+| (7) Select save when finished adding information. |                                                                                                                                                                         |
 Actor | System
 :-- | :-- 
 (1) Example | &nbsp;
