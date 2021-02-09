@@ -1,16 +1,20 @@
 Creating a List
 
-Actor | System
-:-- | :-- 
-(1) Example | &nbsp;
-&nbsp; | (2) Response
+User A                                        | System
+:--                                           | :--
+(1) User presses button to create a new list. | &nbsp;
+&nbsp;                                        | (2) Open List Creation window and prompt for a list name.
+(3) User types a name and presses Enter.      | &nbsp;
+&nbsp;                                        | (4) Check list name doesn't already exist. If so, create the new list and set as current list.
 
 Modifying Lists
 
-Actor | System
-:-- | :-- 
-(1) Example | &nbsp;
-&nbsp; | (2) Response
+User A                                                    | System
+:--                                                       | :-- 
+(1) User selects a list and presses Edit button.          | &nbsp;
+&nbsp;                                                    | (2) Ensure list belongs to User A. If not, disallow editing. Otherwise, open List Edit window.
+(3) User modifies the name of the list and presses Enter. | &nbsp;
+&nbsp;                                                    | (4) Check list name doesn't already exist. If so, duplicate all tasks and information from the list to a new list with the modified name. Delete old list and alert user of successful modification.
 
 Searching for a Specific Task
 
@@ -54,3 +58,20 @@ Actor | System
 (1) Example | &nbsp;
 &nbsp; | (2) Response
 
+User Log In
+
+Actor | System
+:-- | :-- 
+(1) Example | &nbsp;
+&nbsp; | (2) Response
+
+Creating New User
+
+New User                                     | System
+:--                                          | :-- 
+(1) User starts program                      | &nbsp;
+&nbsp;                                       | (2) Show login screen with a button to Create New User
+(3) User presses Create New User button      | &nbsp;
+&nbsp;                                       | (4) Switch to Create New User window. Prompt user for email, full name, picture, bio, and password.
+(5) User fills all fields and presses enter. | &nbsp;
+&nbsp;                                       | (6) Ensure all fields are filled and check email is not already in use. If so then add user information to user.json and log into the system as the newly created user.
