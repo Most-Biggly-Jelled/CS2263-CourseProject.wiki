@@ -51,21 +51,25 @@ Actor | System
 
 Moving Tasks Between Lists
 
-Actor                                                           | System
+User                                                           | System
 :--                                                             | :--
-(1) User selects "Move to Another List under the task options"  | &nbsp;
-&nbsp;                                                          | (2) System provides a list of available lists for the user to choose from
-(3) User selects list to move task to                           | &nbsp;
+(1) User selects "Move to Another List under the task options."  | &nbsp;
+&nbsp;                                                          | (2) System provides a list of available lists for the user to choose from.
+(3) User selects list to move task to.                          | &nbsp;
 &nbsp;                                                          | (4) System asks for confirmation "Move <name_of_task> to <selected_list>?"
-(5) User selects "Move" (or cancel to cancel the process)       | &nbsp;
-&nbsp;                                                          | (6) System removes task from original list and adds it to the selected list
+(5) User selects "Move" (or cancel to cancel the process).       | &nbsp;
+&nbsp;                                                          | (6) System removes task from original list and adds it to the selected list.
 
 Changing Views
 
 User | System
-:-- | :--
-(1) Example | &nbsp;
-&nbsp; | (2) Response
+:--                                                             | :--
+(1) User selects a "Change List" options.                        | &nbsp;
+&nbsp;                                                          | (2) System provides a list of available lists for the user to view
+(3) User selects list to view.                                   | &nbsp;
+&nbsp;                                                          | (4) System removes current tasks from view and displays tasks in the selected list.
+(5) User selects "Move" (or cancel to cancel the process).       | &nbsp;
+&nbsp;                                                          | (6) System removes task from original list and adds it to the selected list.
 
 User Log In
 
