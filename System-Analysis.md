@@ -26,7 +26,6 @@ Searching For a Task
 |                                                                    | 4.System displays Tasks matching or similar to user input |
 | 5.User Can Select a task from list                                 |                                                           |
 |                                                                    | 6.System Displays Task                                    |
-|                                                                    |                                                           |
 
 Modifying Tasks
 
