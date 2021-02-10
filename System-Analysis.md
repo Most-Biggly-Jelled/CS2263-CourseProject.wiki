@@ -30,10 +30,19 @@ Searching For a Task
 
 Modifying Tasks
 
-Actor | System
-:-- | :--
-(1) Example | &nbsp;
-&nbsp; | (2) Response
+| Actor                                                                  | System                                                                                                      |
+|------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
+| 1. User Opens Program                                                  |                                                                                                             |
+|                                                                        | 2. System shows splash screen, opens program, and prompts for login                                         |
+| 3. User logs in                                                        |                                                                                                             |
+|                                                                        | 4. System verifies credentials, if correct continue, otherwise display error and prompt for new login info  |
+| 5. User can select their list/tasks or search for list/task            |                                                                                                             |
+|                                                                        | 6. User can select "edit" from list or task page(only available if this was a task or list created by them) |
+| 7. User is allowed to edit list or task and must save before exiting.  |                                                                                                             |
+|                                                                        | 8. If user has not saved, prompt with warning message if user has saved, skip this step                     |
+| 9. User may now view edited list and task                              |                                                                                                             |
+|                                                                        |                                                                                                             |
+|                                                                        |                                                                                                             |
 
 Creating Sub-Tasks
 | Actor                                             | System                                                                                                                                                                  |
