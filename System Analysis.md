@@ -10,7 +10,7 @@ User A                                        | System
 Modifying Lists
 
 User A                                                    | System
-:--                                                       | :-- 
+:--                                                       | :--
 (1) User selects a list and presses Edit button.          | &nbsp;
 &nbsp;                                                    | (2) Ensure list belongs to User A. If not, disallow editing. Otherwise, open List Edit window.
 (3) User modifies the name of the list and presses Enter. | &nbsp;
@@ -19,14 +19,14 @@ User A                                                    | System
 Searching for a Specific Task
 
 Actor | System
-:-- | :-- 
+:-- | :--
 (1) Example | &nbsp;
 &nbsp; | (2) Response
 
 Modifying Tasks
 
 Actor | System
-:-- | :-- 
+:-- | :--
 (1) Example | &nbsp;
 &nbsp; | (2) Response
 
@@ -45,35 +45,39 @@ Creating Sub-Tasks
 Deleting Tasks
 
 Actor | System
-:-- | :-- 
+:-- | :--
 (1) Example | &nbsp;
 &nbsp; | (2) Response
 
 Moving Tasks Between Lists
 
-Actor | System
-:-- | :-- 
-(1) Example | &nbsp;
-&nbsp; | (2) Response
+Actor                                                           | System
+:--                                                             | :--
+(1) User selects "Move to Another List under the task options"  | &nbsp;
+&nbsp;                                                          | (2) System provides a list of available lists for the user to choose from
+(3) User selects list to move task to                           | &nbsp;
+&nbsp;                                                          | (4) System asks for confirmation "Move <name_of_task> to <selected_list>?"
+(5) User selects "Move" (or cancel to cancel the process)       | &nbsp;
+&nbsp;                                                          | (6) System removes task from original list and adds it to the selected list
 
 Changing Views
 
-Actor | System
-:-- | :-- 
+User | System
+:-- | :--
 (1) Example | &nbsp;
 &nbsp; | (2) Response
 
 User Log In
 
 Actor | System
-:-- | :-- 
+:-- | :--
 (1) Example | &nbsp;
 &nbsp; | (2) Response
 
 Creating New User
 
 New User                                     | System
-:--                                          | :-- 
+:--                                          | :--
 (1) User starts program                      | &nbsp;
 &nbsp;                                       | (2) Show login screen with a button to Create New User
 (3) User presses Create New User button      | &nbsp;
