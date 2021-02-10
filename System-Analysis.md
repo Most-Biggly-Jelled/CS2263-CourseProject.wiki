@@ -40,9 +40,7 @@ Modifying Tasks
 |                                                                        | 6. User can select "edit" from list or task page(only available if this was a task or list created by them) |
 | 7. User is allowed to edit list or task and must save before exiting.  |                                                                                                             |
 |                                                                        | 8. If user has not saved, prompt with warning message if user has saved, skip this step                     |
-| 9. User may now view edited list and task                              |                                                                                                             |
-|                                                                        |                                                                                                             |
-|                                                                        |                                                                                                             |
+| 9. User may now view edited list and task                              |                                                                                                             |                                                                                                     |
 
 Creating Sub-Tasks
 | Actor                                             | System                                                                                                                                                                  |
@@ -66,13 +64,6 @@ Deleting Tasks
 | (5) Selects "Yes"                              |                                                                                        |
 |                                                | (6) Deletes task and updates the JSON file for that user.                              |
 
-
-Actor | System
-:-- | :--
-(1) Example | &nbsp;
-&nbsp; | (2) Response
->>>>>>> 66f893188e71b650177889a1e7a91c842df223f4
-
 Moving Tasks Between Lists
 
 User                                                           | System
@@ -95,12 +86,15 @@ User | System
 (5) User selects "Move" (or cancel to cancel the process).       | &nbsp;
 &nbsp;                                                          | (6) System removes task from original list and adds it to the selected list.
 
-User Log In
+Admin Resets User Password
 
-Actor | System
+Admin | System
 :-- | :--
-(1) Example | &nbsp;
-&nbsp; | (2) Response
+(1) Admin starts program and logs in with admin username and password | &nbsp;
+&nbsp; | (2) Validate admin credentials and show modified admin UI with list of users.
+(3) Admin selects specific user to reset their password | &nbsp;
+&nbsp; | (4) Open UI to modify the specified user
+(5) Admin changes user's password and notifies user of change so they can log in. | &nbsp;
 
 Creating New User
 
