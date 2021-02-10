@@ -16,12 +16,17 @@ User A                                                    | System
 (3) User modifies the name of the list and presses Enter. | &nbsp;
 &nbsp;                                                    | (4) Check list name doesn't already exist. If so, duplicate all tasks and information from the list to a new list with the modified name. Delete old list and alert user of successful modification.
 
-Searching for a Specific Task
+Searching For a Task
 
-Actor | System
-:-- | :--
-(1) Example | &nbsp;
-&nbsp; | (2) Response
+| Actor                                                              | System                                                    |
+|--------------------------------------------------------------------|-----------------------------------------------------------|
+| 1.User selects the search "Button" or "Prompt"                     |                                                           |
+|                                                                    | 2.System Asks user to input search                        |
+| 3.User inputs search and apply filters (labels priority, due date) |                                                           |
+|                                                                    | 4.System displays Tasks matching or similar to user input |
+| 5.User Can Select a task from list                                 |                                                           |
+|                                                                    | 6.System Displays Task                                    |
+|                                                                    |                                                           |
 
 Modifying Tasks
 
