@@ -43,11 +43,14 @@ Creating Sub-Tasks
 
 
 Deleting Tasks
-
-Actor | System
-:-- | :-- 
-(1) Example | &nbsp;
-&nbsp; | (2) Response
+| Actor                                          | System                                                                                 |
+|------------------------------------------------|----------------------------------------------------------------------------------------|
+| (1) Selects the task that needs to be deleted. |                                                                                        |
+|                                                | (2) Accesses and displays task.                                                        |
+| (3) Selects "Delete"                           |                                                                                        |
+|                                                | (4) Confirms that the user wishes to delete the task and associated subtasks (if any). |
+| (5) Selects "Yes"                              |                                                                                        |
+|                                                | (6) Deletes task and updates the JSON file for that user.                              |
 
 Moving Tasks Between Lists
 
