@@ -43,7 +43,6 @@ Creating Sub-Tasks
 
 
 Deleting Tasks
-<<<<<<< HEAD
 | Actor                                          | System                                                                                 |
 |------------------------------------------------|----------------------------------------------------------------------------------------|
 | (1) Selects the task that needs to be deleted. |                                                                                        |
@@ -52,7 +51,7 @@ Deleting Tasks
 |                                                | (4) Confirms that the user wishes to delete the task and associated subtasks (if any). |
 | (5) Selects "Yes"                              |                                                                                        |
 |                                                | (6) Deletes task and updates the JSON file for that user.                              |
-=======
+
 
 Actor | System
 :-- | :--
