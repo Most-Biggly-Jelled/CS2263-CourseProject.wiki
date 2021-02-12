@@ -1,4 +1,9 @@
-Creating a List
+# Use Case Diagram
+![UML use case diagram for to-do list manager](images/UseCaseDiagram.png "To-do list use case diagram")
+
+
+# Use Cases
+## Creating a List (ID: List-Create)
 
 User A                                        | System
 :--                                           | :--
@@ -7,7 +12,7 @@ User A                                        | System
 (3) User types a name and presses Enter.      | &nbsp;
 &nbsp;                                        | (4) Check list name doesn't already exist. If so, create the new list and set as current list.
 
-Modifying Lists
+## Modifying Lists (ID: List-Modify)
 
 User A                                                    | System
 :--                                                       | :--
@@ -16,7 +21,7 @@ User A                                                    | System
 (3) User modifies the name of the list and presses Enter. | &nbsp;
 &nbsp;                                                    | (4) Check list name doesn't already exist. If so, duplicate all tasks and information from the list to a new list with the modified name. Delete old list and alert user of successful modification.
 
-Searching For a Task
+## Searching For a Task (ID: Task-Search)
 
 | Actor                                                              | System                                                    |
 |--------------------------------------------------------------------|-----------------------------------------------------------|
@@ -27,7 +32,7 @@ Searching For a Task
 | 5.User Can Select a task from list                                 |                                                           |
 |                                                                    | 6.System Displays Task                                    |
 
-Modifying Tasks
+## Modifying Tasks (ID: Task-Modify)
 
 | Actor                                                                  | System                                                                                                      |
 |------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
@@ -41,7 +46,7 @@ Modifying Tasks
 |                                                                        | 8. If user has not saved, prompt with warning message if user has saved, skip this step                     |
 | 9. User may now view edited list and task                              |                                                                                                             |                                                                                                     |
 
-Creating Sub-Tasks
+## Creating Sub-Tasks (ID: Subtask)
 | Actor                                             | System                                                                                                                                                                  |
 |---------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | (1) User selects a task from a list.              |                                                                                                                                                                         |
@@ -53,7 +58,7 @@ Creating Sub-Tasks
 | (7) Select save when finished adding information. |                                                                                                                                                                         |
 
 
-Deleting Tasks
+## Deleting Tasks (ID: Task-Delete)
 | Actor                                          | System                                                                                 |
 |------------------------------------------------|----------------------------------------------------------------------------------------|
 | (1) Selects the task that needs to be deleted. |                                                                                        |
@@ -63,7 +68,7 @@ Deleting Tasks
 | (5) Selects "Yes"                              |                                                                                        |
 |                                                | (6) Deletes task and updates the JSON file for that user.                              |
 
-Moving Tasks Between Lists
+## Moving Tasks Between Lists (ID: Task-Move)
 
 User                                                           | System
 :--                                                             | :--
@@ -74,7 +79,7 @@ User                                                           | System
 (5) User selects "Move" (or cancel to cancel the process).       | &nbsp;
 &nbsp;                                                          | (6) System removes task from original list and adds it to the selected list.
 
-Changing Views
+## Changing Views (ID: List-Change)
 
 User | System
 :--                                                             | :--
@@ -85,7 +90,7 @@ User | System
 (5) User selects "Move" (or cancel to cancel the process).       | &nbsp;
 &nbsp;                                                          | (6) System removes task from original list and adds it to the selected list.
 
-Admin Resets User Password
+## Admin Resets User Password (ID: Admin-Reset)
 
 Admin | System
 :-- | :--
@@ -95,7 +100,7 @@ Admin | System
 &nbsp; | (4) Open UI to modify the specified user
 (5) Admin changes user's password and notifies user of change so they can log in. | &nbsp;
 
-Creating New User
+## Creating New User (ID: User-Create)
 
 New User                                     | System
 :--                                          | :--
