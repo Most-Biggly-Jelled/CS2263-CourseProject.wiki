@@ -2,20 +2,69 @@
 Below are the acceptance tests organized according to their corresponding use case.
 
 ## Creating a List (ID: List-Create)
+### Main Flow
+**Given:** To-do list manager main window after logging in.
 
-**Given:** //
+**When:** User clicks a "Create New List" button.
 
-**When:** //
+**And:** User enters a valid and unique name for the new list.
 
-**Then:** //
+**Then:** Create a new empty list using the name input.
+
+### Non-Unique List Name
+**Given:** To-do list manager main window after logging in.
+
+**When:** User clicks a "Create New List" button.
+
+**And:** User enters a list name that already exists for that user.
+
+**Then:** Alert user a list with that name already exists. Return to name input window.
+
+### Illegal List Name
+**Given:** To-do list manager main window after logging in.
+
+**When:** User clicks a "Create New List" button.
+
+**And:** User enters a list name that contains illegal characters.
+
+**Then:** Alert user the list contains illegal characters and can not be created. Return to name input window.
+
 
 ## Modifying Lists (ID: List-Modify)
+### Main Flow
+**Given:** At least 1 list already created with a valid name.
 
-**Given:** //
+**When:** User selects a list and clicks a "Edit List" button.
 
-**When:** //
+**And:** User enters a valid and unique name for the list.
 
-**Then:** //
+**Then:** Create a new list using name input. Move all tasks from old list to the new list. Ensure new list is created correctly then delete the old list.
+
+### Non-Unique New Name
+**Given:** At least 1 list already created with a valid name.
+
+**When:** User selects a list and clicks a "Edit List" button.
+
+**And:** User enters a list name that is already in use for the user.
+
+**Then:** Alert user the list name is already in use. Return to List Modification window.
+
+### Illegal New List Name
+**Given:** At least 1 list already created with a valid name.
+
+**When:** User selects a list and clicks a "Edit List" button.
+
+**And:** User enters a list name that contains illegal characters.
+
+**Then:** Alert user the list contains illegal characters and can not be modified. Return to List Modification window.
+
+
+### Corrupted List to Modify
+**Given:** At least 1 list already created that has been corrupted either by external user modification or a write error.
+
+**When:** User selects the list and clicks a "Edit List" button.
+
+**Then:** Alert user the list is corrupted. Attempt to move all tasks from list to a new placeholder list. Prompt user to delete the corrupted list.
 
 ## Searching For a Task (ID: Task-Search)
 
@@ -66,12 +115,19 @@ Below are the acceptance tests organized according to their corresponding use ca
 **Then:** //
 
 ## Admin Resets User Password (ID: Admin-Reset)
+### Main Flow
+**Given:** To-do list manager main window after logging in as an admin.
 
-**Given:** //
+**When:** Admin selects a user who cannot remember their password. Admin clicks a "Reset Password" button and inputs a new password.
 
-**When:** //
+**Then:** Change password for the selected user. Notify admin the password was successfully changed.
 
-**Then:** //
+### Corrupted User
+**Given:** To-do list manager main window after logging in as an admin where a user has forgotten their password and corrupted their files in the process of attempting to recover their password.
+
+**When:** Admin selects a user whose file has been corrupted either by external user modification or a file write error.
+
+**Then:** Alert admin the user is corrupted and cannot be accessed. Attempt to recover any data from user and move it to a new temporary user. Prompt admin to delete the corrupted user.
 
 ## Creating New User (ID: User-Create)
 
