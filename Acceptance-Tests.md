@@ -1,4 +1,3 @@
-# Acceptance Tests
 Below are the acceptance tests organized according to their corresponding use case.
 
 ## Creating a List (ID: List-Create)
