@@ -159,9 +159,16 @@ Below are the acceptance tests organized according to their corresponding use ca
 **Then:** Alert admin the user is corrupted and cannot be accessed. Attempt to recover any data from user and move it to a new temporary user. Prompt admin to delete the corrupted user.
 
 ## Creating New User (ID: User-Create)
+### Main Flow
+**Given:** To-do list manager login screen.
 
-**Given:** //
+**When:** New user selects "Create New User" button and enters a unique, legal user name and a password.
 
-**When:** //
+**Then:** Create new user using name and password input. Log the user in and show the main window.
 
-**Then:** //
+### Non-Unique E-Mail
+**Given:** To-do list manager login screen.
+
+**When:** New user selects "Create New User" button and enters an email already in use by another user.
+
+**Then:** Alert the user the email is already in use.
