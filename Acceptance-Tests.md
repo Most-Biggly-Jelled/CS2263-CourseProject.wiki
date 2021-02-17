@@ -83,19 +83,47 @@ Below are the acceptance tests organized according to their corresponding use ca
 
 ## Creating Sub-Tasks (ID: Subtask)
 
-**Given:** //
+### Main Flow
+**Given:** One task
 
-**When:** //
+**When:** The user selects "Add SubTask"
 
-**Then:** //
+**Then:** The system creates a new task under the parent task with information supplied by the user.
+
+### Task has a Parent Task
+
+**Given:** A task
+
+**When:** The task already has a parent task (i.e. the task is already a subtask)
+
+**Then:** Print appropriate message to the user and exit.
+
+### Illegal Name
+**Given:** A task
+
+**When:** The user tries to name the new subtask using illegal characters
+
+**Then:** The system informs the user that the subtask name is illegal and prompts user to give a legal subtask name.
 
 ## Deleting Tasks (ID: Task-Delete)
 
-**Given:** //
+### Main Flow
+**Given:** A task
 
-**When:** //
+**When:** User selects "Delete"
 
-**Then:** //
+**And:** The system asks to confirm deletion and user confirms
+
+**Then:** The system deletes the task, any associated subtasks, and updates the JSON file for that user.
+
+### User fails to Confirm
+**Given:** A task
+
+**When:** User selects "Delete"
+
+**And:** The system asks to confirm deletion and user selects "Cancel Deletion"
+
+**Then:** System exits without deleting.
 
 ## Moving Tasks Between Lists (ID: Task-Move)
 
