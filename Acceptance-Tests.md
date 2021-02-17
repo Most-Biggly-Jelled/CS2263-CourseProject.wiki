@@ -100,6 +100,7 @@ Below are the acceptance tests organized according to their corresponding use ca
 ## Moving Tasks Between Lists (ID: Task-Move)
 
 **Given:** At task to be moved
+
 **And:** A list to move the task to
 
 **When:** User select the "Move to Another List" option
