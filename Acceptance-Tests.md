@@ -99,19 +99,20 @@ Below are the acceptance tests organized according to their corresponding use ca
 
 ## Moving Tasks Between Lists (ID: Task-Move)
 
-**Given:** //
+**Given:** At task to be moved
+**And:** A list to move the task to
 
-**When:** //
+**When:** User select the "Move to Another List" option
 
-**Then:** //
+**Then:** System removes the given task from its current list and adds it to the given list
 
 ## Changing Views (ID: List-Change)
 
-**Given:** //
+**Given:** A list to view
 
-**When:** //
+**When:** The user requests to change the displayed list
 
-**Then:** //
+**Then:** System removes current list from the window and adds the requested list
 
 ## Admin Resets User Password (ID: Admin-Reset)
 ### Main Flow

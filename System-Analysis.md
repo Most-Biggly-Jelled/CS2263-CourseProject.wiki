@@ -72,7 +72,7 @@ User A                                                    | System
 
 User                                                           | System
 :--                                                             | :--
-(1) User selects "Move to Another List under the task options."  | &nbsp;
+(1) User selects "Move to Another List" under the task options."  | &nbsp;
 &nbsp;                                                          | (2) System provides a list of available lists for the user to choose from.
 (3) User selects list to move task to.                          | &nbsp;
 &nbsp;                                                          | (4) System asks for confirmation "Move <name_of_task> to <selected_list>?"
