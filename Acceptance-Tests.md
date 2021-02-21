@@ -67,19 +67,19 @@ Below are the acceptance tests organized according to their corresponding use ca
 
 ## Searching For a Task (ID: Task-Search)
 
-**Given:** //
+**Given:** A task
 
-**When:** //
+**When:** User inputs task they are searching for
 
-**Then:** //
+**Then:** System Displays tasks with similar entries/keywords to user search
 
 ## Modifying Tasks (ID: Task-Modify)
 
-**Given:** //
+**Given:** User selects a task
 
-**When:** //
+**When:** User selects modify task
 
-**Then:** //
+**Then:** System allows user to modify task with text fields and is then prompted to save. 
 
 ## Creating Sub-Tasks (ID: Subtask)
 
