@@ -1,5 +1,5 @@
 # Use Case Diagram
-![UML use case diagram for to-do list manager](images/UseCaseDiagram.png "To-do list use case diagram")
+![UML use case diagram for to-do list manager](images/uml/UseCaseDiagram.png "To-do list use case diagram")
 
 
 # Use Cases
