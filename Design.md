@@ -32,6 +32,9 @@
 # Implementation Class Diagram
 ![UML implementation class diagram](images/uml/ImplementationClassDiagram.png "UML implementation class diagram of the to-do list project design.")
 
+# Design Patterns
+We are using the Facade design pattern to create our to-do list manager. Our reasoning for this design decision is to make it easy to modify the UI without making changes to the underlying system.
+
 # UI Design
 ## User view
 ![UI user view wireframe](images/ui/User_view.png "UI wireframe for the regular user view upon entering the program.")
