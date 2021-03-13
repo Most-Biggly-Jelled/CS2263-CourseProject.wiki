@@ -41,3 +41,12 @@ We are using the Facade design pattern to create our to-do list manager. Our rea
 
 ## Admin view
 ![UI admin view wireframe](images/ui/Admin_view.png "UI wireframe for the admin upon entering the program.")
+
+## Login
+![UI admin view wireframe](images/ui/Login.jpg "UI wireframe for the login upon entering the program.")
+
+## New List
+![UI admin view wireframe](images/ui/NewList.jpg "UI wireframe for making a new list.")
+
+## New Task
+![UI admin view wireframe](images/ui/NewTask.jpg "UI wireframe for making a new task.")
