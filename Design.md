@@ -50,5 +50,9 @@ We are using the Facade design pattern to create our to-do list manager. Our rea
 
 ## New Task
 ![UI admin view wireframe](images/ui/NewTask.jpg "UI wireframe for making a new task.")
-## Modifying List, Task, and List UI
+## List UI
 ![](https://i.imgur.com/kKnajbg.png)
+## Modifying Task
+![](https://i.imgur.com/EYWiSkO.png)
+## Modifying List
+![](https://i.imgur.com/1O4t38a.png)
